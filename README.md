@@ -77,6 +77,5 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=keremuss&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&custom_title=keremuss%27s%20GitHub%20Stats" alt="GitHub stats" />
   <img height="165" src="https://streak-stats.demolab.com?user=keremuss&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
